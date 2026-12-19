@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Room Girl 整合包和 PlayHome 整合包怎么选：I社整合包汉化、解压和启动检查指南</title>
+<meta name="description" content="Room Girl 整合包和 PlayHome 整合包怎么选：I社整合包汉化、解压和启动检查指南">
+<link rel="canonical" href="https://wailianbot1.github.io/illusionxx-com/roomgirl-playhome-zhenghebao-zhinan.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/illusionxx-com/">资料笔记</a></p>
+<h1>Room Girl 整合包和 PlayHome 整合包怎么选：I社整合包汉化、解压和启动检查指南</h1>
+<p>搜「Room Girl 整合包」「PlayHome 整合包」「I社 整合包 汉化」的人，最常遇到的不是找不到包，而是下好以后不知道怎么判断这个包适不适合自己：说明里写的版本对不对，汉化有没有带全，解压以后能不能直接启动。下面按选包、下载、解压、首次启动、排查的顺序整理一份清单，最后再说明 Room Girl 和 PlayHome 各自要注意的地方。文中作品仅支持 PC 电脑，没有手机版。</p>
+<h2>一、先看清整合包的说明</h2>
+<p>整合包和原版的区别，在于整合包通常已经把插件框架、翻译插件、中文文本和一批常用 Mod 配好了。不同作者做的包，内容和搭配都不一样，所以选包时不要只看名字，先看说明里有没有写清下面几件事：</p>
+<ol><li>基于哪个版本的游戏本体。版本写得含糊的包，后面插件不匹配的概率更高。</li><li>有没有带中文，中文是界面、文本，还是只有一部分。</li><li>带了哪些插件和 Mod，有没有列出清单。</li><li>怎么更新，更新时会不会覆盖自己的存档和人物卡。</li><li>对硬盘空间和电脑配置有什么要求。</li></ol>
+<p>说明里这几项都没写的，建议先放下，换一个说明清楚的包。</p>
+<h2>二、I社整合包的汉化怎么判断</h2>
+<p>汉化是很多人挑整合包的主要原因，但也是最容易出问题的地方。拿到一个带汉化的整合包，可以这样判断：</p>
+<ul><li>第一次启动后看主菜单和设置页，如果大部分已经是中文，说明翻译插件和文本都加载了。</li><li>如果一半中文、一半日文，多半是翻译文本不全，或者翻译插件没有加载。</li><li>如果显示成方块或乱码，先检查 Windows 的区域设置，再看字体是否齐全。</li><li>如果全部还是日文，先确认这个包本身是否带中文，再看插件目录里的翻译插件有没有被禁用。</li></ul>
+<p>不同作品的汉化资源年代不同，插件版本也不同。不要把一部作品的翻译插件直接复制到另一部作品里，也不要混用不同作者整合包里的插件。</p>
+<h2>三、下载和解压</h2>
+<p>整合包体积通常比较大，下载时常见的问题是分卷不全、下载中断后文件损坏。下载完成后，先确认所有分卷都在，再解压；解压时报错，多半是某个分卷没下完或损坏，需要重新下载那个分卷。</p>
+<p>解压时注意三点：</p>
+<ol><li>解压到路径短、全英文的目录，例如 D:\Games\RG。路径里有中文或特殊符号，是白屏、读档失败的常见原因。</li><li>不要解压到已经装过其他版本的目录里。整合包是一整套环境，覆盖安装容易造成插件冲突。</li><li>解压后先看目录结构，确认游戏主程序在最外层，没有多套一层文件夹。</li></ol>
+<h2>四、首次启动的检查顺序</h2>
+<ol><li>先装好 VC++、DirectX、.NET 等运行库。写着「免安装」的包只是不用运行安装程序，缺少的运行库仍然要装。</li><li>第一次启动先不加自己的 Mod 和人物卡，确认能进主菜单、中文正常显示。</li><li>进游戏后新建一个存档并保存，再退出重进，确认存档能读取。</li><li>确认正常以后，再把人物卡放进对应的 UserData 目录，然后一个个加 Mod，每加一批启动测一次。</li><li>换整合包、换电脑之前，把整个 UserData 复制出来备份。</li></ol>
+<h2>五、Room Girl 整合包要注意什么</h2>
+<p>Room Girl 有 Paradise 这类扩展内容。Paradise 要不要另外准备，取决于你拿到的整合包是否已经包含，包里的说明一般会写；拿不准就先看说明，不要凭名字判断。</p>
+<p>Room Girl 的人物卡和其他作品一样是 PNG 图片，但数据格式不同，不能互相读取。读不出来时，先确认这张卡是不是 Room Girl 的卡，再确认文件是不是原始 PNG，没有被聊天软件或网站压缩过。</p>
+<h2>六、PlayHome 整合包要注意什么</h2>
+<p>PlayHome 配置要求低，Mod 也比较齐全，不少人从它开始接触 I社作品。它是较早的作品，版本号的说法比较乱，选整合包时要以包内说明写的版本为准。汉化资源年代较早，是最容易出现版本搭配问题的部分，BepInEx 和基础插件必须与游戏本体版本对应。</p>
+<p>PlayHome 的人物卡放在游戏目录 UserData\chara 下按性别区分的子文件夹里。不少旧卡依赖的 Mod 现在不好找，读进来以后衣服、发型变成默认，是缺 Mod，不是卡坏了。HS2 的卡不能直接用在 PlayHome。</p>
+<h2>七、常见现象对照</h2>
+<ul><li>启动就报错或闪退：先看插件和本体版本是否对应，再看安装路径是否含中文。</li><li>新游戏没有反应：插件版本不匹配，或者插件目录结构不对。</li><li>读不了存档：存档位置不对，或存档来自别的版本。</li><li>读人物卡缺衣服、缺发型：缺少卡作者使用的 Mod。</li><li>游戏很卡：整合包里 Mod 太多，配置较低的电脑可以换 Mod 较少的包。</li></ul>
+<p>更详细的说明可以看这几页：<a href="https://illusionxx.com/guides/room-girl-zhenghebao.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">Room Girl 整合包怎么选</a>、<a href="https://illusionxx.com/guides/playhome-zhenghebao.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">PlayHome 整合版怎么选</a>、<a href="https://illusionxx.com/guides/hs2-zhenghebao.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">甜心选择2整合包怎么选</a>。</p>
+<p>想按作品、按版本找整理好的整合包、汉化补丁和人物卡合集，可以到 <a href="https://illusiong.com?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">https://illusiong.com?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219</a> 查看。</p>
+<p>本文与 ILLUSION、ILLGAMES 无隶属关系。文中作品仅支持 PC 电脑，没有手机版。</p>
+</body>
+</html>
