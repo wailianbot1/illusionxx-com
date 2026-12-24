@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Room Girl 存档位置、角色数据备份与重装系统后迁移恢复指南</title>
+<meta name="description" content="Room Girl 存档位置、角色数据备份与重装系统后迁移恢复指南">
+<link rel="canonical" href="https://wailianbot1.github.io/illusionxx-com/room-girl-cundang-beifen-qianyi-zhinan.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/illusionxx-com/">资料笔记</a></p>
+<h1>Room Girl 存档位置、角色数据备份与重装系统后迁移恢复指南</h1>
+<p>搜「Room Girl存档位置」「Room Girl存档在哪」「Room Girl角色卡备份」「Room Girl重装系统存档」的人，通常是准备换电脑、重装系统或者重装游戏，担心自己捏的角色、保存的进度和收集的服装数据丢失。Room Girl 的存档、角色卡和用户数据分散在游戏目录和系统的用户目录里，只复制其中一个位置，迁移后常常会发现角色不见了，或者设置被恢复成默认。下面按数据分类说明存放位置的查找方法、备份步骤，以及重装后的恢复和检查。Room Girl 只能在电脑（Windows）上玩，没有手机版。</p>
+<h2>一、Room Girl 的数据分哪几类</h2>
+<p>备份之前，先弄清楚需要保存哪些内容：</p>
+<ul><li>角色卡：在角色编辑器里保存的角色，通常是 png 格式的文件，图片里同时记录了角色数据。</li><li>服装卡和坐标卡：保存的服装搭配，以及部分场景、姿势相关的数据文件。</li><li>游戏进度存档：游戏过程中保存的进度，记录了当前的剧情和状态。</li><li>游戏设置：分辨率、音量、画质等配置。</li><li>截图：拍照模式保存的图片。</li><li>模组和插件：整合包里额外加入的服装、发型模组和功能插件。迁移后如果缺少这些，原来的角色卡可能显示不完整。</li></ul>
+<p>不同类型的数据可能放在不同的位置，备份时要全部考虑到。</p>
+<h2>二、查找存档位置的方法</h2>
+<p>不同整合包、不同版本的存放位置可能略有差别，最可靠的办法是自己查找：</p>
+<ol><li>打开游戏目录，按文件夹查看，找名称里带有 UserData、save、chara 之类字样的文件夹。角色卡一般放在 UserData 下按类型分好的子文件夹里。</li><li>按 Win+R，输入 %userprofile%\AppData\LocalLow，查看里面是否有和游戏或制作方名称相关的文件夹。部分设置和存档会保存在这里。</li><li>在文件资源管理器的搜索框里，按修改时间排序，找最近保存角色或进度时生成的文件。</li><li>进入游戏保存一次角色或进度，然后回到电脑上看哪个文件夹的修改时间刚刚变化，就能确定实际位置。</li><li>如果游戏装在 Program Files 目录下，系统可能会把写入的数据重定向到用户目录，这时游戏目录里看不到存档，需要到用户目录里找。</li></ol>
+<h2>三、备份步骤</h2>
+<p>找到位置后，按下面步骤备份：</p>
+<ol><li>完全退出游戏，确保没有文件正在被写入。</li><li>新建一个备份文件夹，比如在另一个硬盘或移动硬盘上建「RoomGirl备份」加日期。</li><li>把游戏目录下的 UserData 文件夹整个复制过去，里面通常包含角色卡、服装卡等用户数据。</li><li>把系统用户目录里找到的相关文件夹也复制过去。</li><li>如果自己加过模组或插件，把 mods 文件夹和 BepInEx 文件夹也复制一份。</li><li>截图如果需要保留，一并复制。</li><li>复制完成后，打开备份文件夹，确认文件数量和大小与原位置一致。</li></ol>
+<p>备份最好放在和系统盘不同的硬盘上，或者复制到移动硬盘、网盘。只放在系统盘上，重装系统时如果格式化了整个硬盘，备份也会一起丢失。</p>
+<h2>四、重装系统前的检查清单</h2>
+<p>重装系统前，逐项确认：</p>
+<ul><li>UserData 文件夹已备份。</li><li>用户目录里的设置和存档已备份。</li><li>自己添加的模组和插件已备份，或者记下了它们的名称，方便之后重新获取。</li><li>整合包本身有完整的备份，或者保留了原始压缩包。</li><li>备份文件能正常打开，角色卡图片能正常预览。</li></ul>
+<p>如果硬盘要整个格式化，确认备份已经复制到别的设备上。</p>
+<h2>五、重装后的恢复步骤</h2>
+<ol><li>重新安装系统和显卡驱动，安装游戏需要的运行库。</li><li>把整合包解压或安装到原来类似的路径，路径尽量简短、全英文。</li><li>先启动一次游戏，让游戏生成默认的用户数据文件夹，然后退出游戏。</li><li>把备份的 UserData 文件夹复制回游戏目录，提示覆盖时选择覆盖。</li><li>把备份的用户目录数据复制回对应位置。</li><li>把备份的模组和插件复制回 mods 和 BepInEx 目录。</li><li>启动游戏，进入角色读取界面，检查角色卡是否都在、显示是否正常。</li></ol>
+<h2>六、恢复后常见问题</h2>
+<ul><li>角色列表是空的：多半是 UserData 没有复制到正确的位置，或者复制到了多一层的子文件夹里。对照备份前记下的路径检查。</li><li>角色能读取，但服装或头发显示异常：说明角色卡用到的模组没有恢复，把备份的 mods 文件夹复制回来即可。</li><li>设置恢复成默认：说明设置文件没有恢复，重新设置一次即可，不影响角色数据。</li><li>进度存档不见了：检查进度存档所在的文件夹是否一起备份和恢复。</li><li>游戏启动报错：可能是插件版本和新环境不匹配，先移出后来添加的插件测试。</li></ul>
+<p>不同作品的角色卡格式不同，一般不能直接互相使用，对照关系见 <a href="https://illusionxx.com/guides/ishe-renwuka-jianrong.html?utm_source=github">I社人物卡通用吗：5 部作品对照表</a>。</p>
+<h2>七、日常备份的习惯</h2>
+<ol><li>每次捏好满意的角色后，把角色卡单独复制一份到备份文件夹。</li><li>每周或每次大改模组前，备份一次 UserData 和 mods 文件夹。</li><li>备份文件夹按日期命名，保留最近两三次的备份，避免某次备份本身有问题。</li><li>重要的角色卡可以另外存一份到移动硬盘。</li></ol>
+<h2>八、常见问题</h2>
+<p>问：只备份角色卡图片，够不够？</p>
+<p>答：角色卡图片本身包含角色数据，单独备份可以保住角色。但进度存档、设置和模组需要另外备份。</p>
+<p>问：可以把旧电脑的存档直接复制到新电脑吗？</p>
+<p>答：可以，按上面的恢复步骤操作即可。新电脑上的整合包版本和模组最好和旧电脑一致，否则角色可能显示不完整。</p>
+<p>问：备份文件放在哪里最安全？</p>
+<p>答：放在系统盘以外的硬盘，或者移动硬盘上，重要数据再多存一份。</p>
+<p>问：去哪里找别人分享的角色卡？</p>
+<p>答：可以参考 <a href="https://illusionxx.com/guides/ishe-renwuka-wangzhan.html?utm_source=github">I社人物卡去哪找：渠道怎么选、安全注意和合集</a>，先确认角色卡对应的作品再获取。</p>
+<p>问：手机上能玩 Room Girl 吗？</p>
+<p>答：不能。这类作品只有电脑版，没有手机版。</p>
+<p>Room Girl 整合包的内容、配置要求和安装顺序，见 <a href="https://illusionxx.com/guides/room-girl-zhenghebao.html?utm_source=github">Room Girl 整合包怎么选：汉化整合版、免安装版和解压注意</a>。</p>
+<p>想按作品、按版本找整理好的整合包、汉化补丁和人物卡合集，可以到 <a href="https://illusiong.com/?utm_source=github">illusion中国资源入口</a> 查看。</p>
+<p>本文与 ILLUSION、ILLGAMES 无隶属关系。文中作品仅支持 PC 电脑，没有手机版。</p>
+</body>
+</html>
